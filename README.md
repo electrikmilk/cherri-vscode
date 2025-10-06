@@ -1,4 +1,4 @@
-![Screenshot 2024-05-12 at 14 48 39](https://github.com/electrikmilk/cherri-vscode/assets/4368524/836083d6-4ba4-47f7-9f25-f584416c06bc)
+![VSCode Screenshot](https://github.com/user-attachments/assets/dc34de73-4ae5-4339-a219-d4c902173303)
 
 # Cherri VSCode Extension
 
