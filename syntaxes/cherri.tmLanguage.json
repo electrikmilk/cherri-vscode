@@ -40,7 +40,7 @@
 		"keywords": {
 			"patterns": [{
 				"name": "keyword.control.cherri",
-				"match": "\\b(if|else|repeat|for|color|name|glyph|from|mac|inputs|from|noinput|askfor|getclipboard|menu|item|list|nil|const|action|in|stop|makeVCard|rawAction)\\b"
+				"match": "\\b(if|else|repeat|for|color|name|glyph|from|mac|inputs|from|noinput|askfor|getclipboard|menu|item|list|nil|const|action|in|stop|makeVCard|rawAction|embedFile)\\b"
 			}]
 		},
 		"pragmas": {
@@ -96,6 +96,10 @@
 				{
 					"name": "constants.digits.cherri",
 					"match": "\\b[0-9]+\\b"
+				},
+				{
+					"name": "storage.type.cherri",
+					"match": "const\\ +\\b"
 				}
 			]
 		},
@@ -114,7 +118,7 @@
 		"types": {
 			"patterns": [{
 				"name": "entity.name.type.cherri",
-				"match": "(text|number|bool|dictionary|array|var|float)\\b"
+				"match": "(text|number|bool|dictionary|array|variable|color|float)\\b"
 			}]
 		}
 	},
