@@ -2,12 +2,12 @@
   "name": "cherri-vscode-extension",
   "displayName": "Cherri for VSCode",
   "description": "Provides support for the Cherri Siri Shortcuts programming language. Provides Syntax highlighting and file icon. Originally by erenyenigul.",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "publisher": "electrikmilk",
   "repository": {
     "url": "https://github.com/electrikmilk/cherri-vscode-highlight"
   },
-  "icon": "cherri_icon.png",
+  "icon": "cherri.png",
   "engines": {
     "vscode": "^1.68.0"
   },
@@ -21,8 +21,8 @@
       "extensions": [".cherri"],
       "configuration": "./language-configuration.json",
       "icon": {
-         "light": "./cherri_icon.png",
-         "dark": "./cherri_icon.png"
+         "light": "./file_icon.png",
+         "dark": "./file_icon.png"
        }
     }],
     "grammars": [{
