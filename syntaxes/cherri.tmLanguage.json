@@ -3,51 +3,67 @@
 	"name": "Cherri",
 	"patterns": [
 		{
-			"include": "#keywords"
-		},
-		{
-			"include": "#strings"
-		},
-		{
-			"include": "#pragmas"
-		},
-		{
-			"include": "#declerations"
-		},
-		{
 			"include": "#blockcomments"
 		},
 		{
 			"include": "#linecomments"
 		},
 		{
-			"include": "#contants"
+			"include": "#strings"
+		},
+		{
+			"include": "#rawstrings"
+		},
+		{
+			"include": "#pragmas"
+		},
+		{
+			"include": "#appintents"
 		},
 		{
 			"include": "#actions"
+		},
+		{
+			"include": "#keywords"
+		},
+		{
+			"include": "#declerations"
+		},
+		{
+			"include": "#constants"
+		},
+		{
+			"include": "#variadic"
+		},
+		{
+			"include": "#types"
 		},
 		{
 			"include": "#calls"
 		},
 		{
 			"include": "#variables"
-		},
-		{
-			"include": "#types"
 		}
 	],
 	"repository": {
 		"keywords": {
 			"patterns": [{
 				"name": "keyword.control.cherri",
-				"match": "\\b(if|else|repeat|for|color|name|glyph|from|mac|inputs|from|noinput|askfor|getclipboard|menu|item|list|nil|const|action|in|stop|makeVCard|rawAction|embedFile)\\b"
+				"match": "!mac\\b"
+			}, {
+				"name": "keyword.control.cherri",
+				"match": "\\b(if|else|repeat|for|color|name|glyph|from|mac|inputs|outputs|version|quickactions|noinput|stopwith|askfor|getclipboard|menu|item|list|nil|const|enum|app|function|copy|paste|in|stop|makeVCard|rawAction|embedFile)\\b"
 			}]
 		},
 		"pragmas": {
 			"patterns": [{
 				"name": "keyword.pragma.cherri",
-				"match": "(#include|#define|#import|#question)\\b"
+				"match": "(#include|#define|#import|#question|#ref|#trigger)\\b"
 			}]
+		},
+		"appintents": {
+			"name": "entity.name.type.cherri",
+			"match": "#[a-zA-Z_][a-zA-Z0-9_]*(\\.[a-zA-Z_][a-zA-Z0-9_]*)?\\b"
 		},
 		"strings": {
 			"name": "string.quoted.double.cherri",
@@ -60,9 +76,14 @@
 				},
 				{
 					"name": "string.interpolated.cherri",
-					"match": "\\{.*?\\}"
+					"match": "\\$?\\{.*?\\}"
 				}
 			]
+		},
+		"rawstrings": {
+			"name": "string.quoted.single.cherri",
+			"begin": "'",
+			"end": "'"
 		},
 		"declerations": {
 			"name": "variable.other.cherri",
@@ -91,21 +112,28 @@
 			"patterns": [
 				{
 					"name": "constant.language.cherri",
-					"match": "\\b(CurrentDate|Device|RepeatIndex|RepeatItem|ShortcutInput|Ask)\\b"
+					"match": "\\b(CurrentDate|Device|Clipboard|RepeatIndex|RepeatItem|ShortcutInput|Ask|true|false)\\b"
 				},
 				{
 					"name": "constants.digits.cherri",
-					"match": "\\b[0-9]+\\b"
-				},
-				{
-					"name": "storage.type.cherri",
-					"match": "const\\ +\\b"
+					"match": "\\b[0-9]+(\\.[0-9]+)?\\b"
 				}
 			]
 		},
 		"actions": {
-			"name": "storage.type.cherri",
-			"match": "\\b(action)\\b"
+			"match": "\\b(action)\\b((?:\\s+(?:default|internal|toggleSet|!?mac|v[0-9]+(?:\\.[0-9]+)?[<>]?))*)",
+			"captures": {
+				"1": {
+					"name": "storage.type.cherri"
+				},
+				"2": {
+					"name": "storage.modifier.cherri"
+				}
+			}
+		},
+		"variadic": {
+			"name": "keyword.operator.variadic.cherri",
+			"match": "\\.\\.\\."
 		},
 		"calls": {
 			"name": "entity.name.function.cherri",
@@ -118,7 +146,7 @@
 		"types": {
 			"patterns": [{
 				"name": "entity.name.type.cherri",
-				"match": "(text|number|bool|dictionary|array|variable|color|float)\\b"
+				"match": "\\b(text|rawtext|number|bool|dictionary|array|variable|color|float|date|qty)\\b(?!\\()"
 			}]
 		}
 	},
