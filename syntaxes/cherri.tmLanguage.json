@@ -118,13 +118,7 @@
 		"blockcomments": {
 			"name": "comment.block.cherri",
 			"begin": "/\\*",
-			"end": "\\*/",
-			"patterns": [
-				{
-					"name": "comment.line.double-slash.cherri",
-					"match": "//.*$"
-				}
-			]
+			"end": "\\*/"
 		},
 		"linecomments": {
 			"name": "comment.line.double-slash.cherri",
