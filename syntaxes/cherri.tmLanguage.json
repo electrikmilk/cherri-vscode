@@ -100,7 +100,13 @@
 		"rawstrings": {
 			"name": "string.quoted.single.cherri",
 			"begin": "'",
-			"end": "'"
+			"end": "'",
+			"patterns": [
+				{
+					"name": "constant.character.escape.cherri",
+					"match": "\\\\'"
+				}
+			]
 		},
 		"declerations": {
 			"name": "variable.other.cherri",
