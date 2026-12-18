@@ -4,6 +4,16 @@ All notable changes to the "cherri" extension will be documented in this file.
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## 0.0.7
+
+Updated syntaxes for Cherri v3.0.0:
+
+- Added the `CurrentApp` constant.
+- Fixed `@` variables swallowing quotes and punctuation.
+- Fixed apostrophes in `#define name` opening a string.
+- Fixed escaped quotes (`\'`) ending raw text strings.
+- Fixed `//` inside a block comment hiding the end of the comment.
+
 ## 0.0.6
 
 Updated syntaxes for Cherri v2.4.0:
