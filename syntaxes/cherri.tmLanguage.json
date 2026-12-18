@@ -3,6 +3,9 @@
 	"name": "Cherri",
 	"patterns": [
 		{
+			"include": "#definename"
+		},
+		{
 			"include": "#blockcomments"
 		},
 		{
@@ -54,6 +57,20 @@
 				"name": "keyword.control.cherri",
 				"match": "\\b(if|else|repeat|for|color|name|glyph|from|mac|inputs|outputs|version|quickactions|noinput|stopwith|askfor|getclipboard|menu|item|list|nil|const|enum|app|function|copy|paste|in|stop|makeVCard|rawAction|embedFile)\\b"
 			}]
+		},
+		"definename": {
+			"match": "^(#define)\\s+(name)\\b(.*)$",
+			"captures": {
+				"1": {
+					"name": "keyword.pragma.cherri"
+				},
+				"2": {
+					"name": "keyword.control.cherri"
+				},
+				"3": {
+					"name": "string.unquoted.cherri"
+				}
+			}
 		},
 		"pragmas": {
 			"patterns": [{
