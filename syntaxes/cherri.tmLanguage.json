@@ -89,7 +89,7 @@
 			"name": "variable.other.cherri",
 			"patterns": [{
 				"name": "storage.type.cherri",
-				"match": "@[^ ]+\\b"
+				"match": "@[\\p{L}\\p{N}_]+"
 			}]
 		},
 		"blockcomments": {
