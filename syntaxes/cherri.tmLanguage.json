@@ -129,7 +129,7 @@
 			"patterns": [
 				{
 					"name": "constant.language.cherri",
-					"match": "\\b(CurrentDate|Device|Clipboard|RepeatIndex|RepeatItem|ShortcutInput|Ask|true|false)\\b"
+					"match": "\\b(CurrentDate|CurrentApp|Device|Clipboard|RepeatIndex|RepeatItem|ShortcutInput|Ask|true|false)\\b"
 				},
 				{
 					"name": "constants.digits.cherri",
